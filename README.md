@@ -1,56 +1,56 @@
-# 👋 Hi there, I'm Omer Berkay Baran
+Ömer Berkay Baran
+Software Engineer · Mobile Development, Backend Systems & Applied AI
 
-🚀 **Software Engineer** | Specializing in AI-Driven Applications & Mobile Development
+I build Flutter applications and Go services, and I work on language-model applications that retrieve, process, and translate information. I hold a B.Sc. in Software Engineering from Fırat University and am pursuing a thesis-based M.Sc. in Artificial Intelligence Engineering at Malatya Turgut Özal University.
 
-Passionate about bridging the gap between **Mobile Architecture** and **Generative AI**. I specialize in building scalable systems, optimizing LLM workflows, and developing immersive digital experiences.
 
-* 🎓 **Software Engineering** background with deep expertise in **Flutter**.
-* 🤖 Active researcher in **Generative AI**, specifically **RAG pipelines** and **Autonomous Agents**.
-* 🏗️ Advocate for **Clean Code**, **SOLID principles**, and **Layered Architecture**.
-* 🚀 Currently building innovative Fintech tools and Simulation Games.
 
----
+What I work on
+- Mobile engineering. Over two years with Flutter and Dart. Contributed to the modular architecture, service layer, testing, and performance work for the İKÇÜ Mobile application.
+- Backend engineering. Building Go APIs with PostgreSQL, Redis, and Docker. I’m interested in query performance, caching, concurrent workloads, and reliable real-time communication.
+- Applied AI. Built LangChain-based RAG workflows during my Erasmus+ placement with the International Labour Association (ILA). In a separate year of remote, project-based work with ILA, I contributed to text toxicity detection and translation.
+- Teaching. I teach digital literacy to adults aged 60 and over at Tazelenme Campus, where I create hands-on exercises that make everyday technology easier to use.
+Languages & tools
 
-## 🛠️ Tech Stack & Skills
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Mobile** | Flutter (Advanced), Dart, Riverpod/BLoC |
-| **AI & LLM** | LangChain, RAG Pipelines, Vector Databases, Gemini/GPT Models |
-| **Game Dev** | Unity (C#), Game Physics, AI for NPCs |
-| **Backend** | Go, Node.js, WebSockets, PostgreSQL, Firebase |
-| **Core Concepts** | OOP, TDD, CI/CD, Microservices, Data Structures |
 
----
 
-## 💻 Projects & Technical Highlights
 
-### 📉 **Algorithmic Crypto Trading System**
-* Developing an autonomous trading system utilizing **real-time data analysis** and scientific calculation models.
-* **Focus:** High-frequency data processing, Python, AI-based market prediction.
+Area	Technologies and practices
+Mobile	Flutter, Dart, Riverpod, BLoC, React Native, Expo, modular architecture
+Backend & data	Go, PostgreSQL, Redis, Firebase, WebSockets, Docker Compose
+Web	React, Next.js, JavaScript, HTML, CSS
+AI & data	Python, PyTorch, scikit-learn, LangChain, Google Colab, embeddings, vector search
+Real-time media	LiveKit, WebRTC, one-to-one video communication
+Development	Git, GitHub, Docker, code review, automated testing, dependency and secret scanning
 
-### 🎮 **Simulator (Unity)**
-* Leading the technical architecture and gameplay coding for a detailed simulation game.
-* **Focus:** Unity (C#), Object-Oriented Design, Performance Optimization.
 
-### 🧠 **Enterprise RAG & LLM Pipelines**
-* Engineered secure **RAG pipelines** utilizing advanced chunking strategies and **LangChain**.
-* Built high-scale **web scraping** systems and integrated them with **Vector Databases** for context-aware AI responses.
+Currently exploring
 
-### 📱 **Scalable Mobile Architecture**
-* Designed core infrastructure and modular service layers for complex mobile applications.
-* Implemented generic network layers and automated testing strategies to ensure stability.
 
----
+I’m exploring API development with ASP.NET Core and systems programming in Rust, with an emphasis on concurrency, memory safety, and performance.
+AI engineering
+- LLMs & RAG. Document ingestion, chunking, embeddings, vector retrieval, and evaluation of generated answers against source material.
+- AI agents. Exploring tool calling, structured outputs, multi-step workflows, and evaluation of tool use and task completion.
+- Machine learning & deep learning. Training and comparing models with scikit-learn and PyTorch. I use baselines, held-out data, and error analysis to understand where models perform well and where they fail.
+- Language and speech. Text toxicity detection, translation, speech recognition, voice activity detection, and speech synthesis.
+Backend performance & testing
+Focus	What I work on
+API design	Clear service boundaries, authentication with JWT and Auth0, and predictable error handling
+Performance	Investigating slow queries, indexing, cache behavior, and concurrency bottlenecks
+Testing	Unit and integration tests for service logic, database operations, and failure cases
+Reliability	Reproducible local environments, timeouts, cancellation, and safe retries
+Security	Dependency vulnerability checks and secret scanning with tools such as govulncheck and Gitleaks
 
-## ⚡ Recent Focus & Research
-* **Fintech:** Building automated trading bots with advanced risk management.
-* **Game AI:** Exploring AI-driven NPC behaviors within Unity environments.
-* **Next-Gen AI:** Deep diving into **Gemini 2.0** capabilities and Agentic Workflows.
 
----
-
-## 📫 Get in Touch
-* 📧 **Email:** [omerberkaybaran@gmail.com](mailto:omerberkaybaran@gmail.com)
-* 🌐 **LinkedIn:** [linkedin.com/in/omerberkaybaran](https://www.linkedin.com/in/omerberkaybaran)
-* 📍 **Location:** Elazig, Turkey
+Selected work
+Real-time video platform
+Building the web, mobile, and backend foundations for a one-to-one video platform. The monorepo brings together Go, Next.js, Expo, PostgreSQL, Redis, and LiveKit.
+Live webinar interpretation
+Prototyped a speech-to-speech interpretation workflow that combines Whisper, Silero VAD, machine translation, and XTTS. The demo includes separate speaker and listener interfaces.
+Enterprise document retrieval
+Developed LangChain workflows that prepare documents for vector search and supply relevant passages to an LLM. My work covered data preparation, chunking, retrieval, and response testing.
+<details>
+<summary><strong>Other areas I explore</strong></summary>- Unity and C# — simulation and game prototypes.
+- Fintech — experiments with automated market-data processing and algorithmic trading.
+</details>

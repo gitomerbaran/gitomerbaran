@@ -1,19 +1,20 @@
 # Ömer Berkay Baran
 
-**Software Engineer · Mobile Development, Backend Systems & Applied AI**
+**Software Engineer | Mobile, Backend & Applied AI**
 
-I build Flutter applications and Go services, and I work on language-model applications that retrieve, process, and translate information. I hold a B.Sc. in Software Engineering from Fırat University and am pursuing a thesis-based M.Sc. in Artificial Intelligence Engineering at Malatya Turgut Özal University.
+I build mobile applications with Flutter, develop backend services in Go, and work on AI features for search, language, and speech. I graduated in Software Engineering from Fırat University and am pursuing a thesis-based M.Sc. in Artificial Intelligence Engineering at Malatya Turgut Özal University.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gitomerbaran)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/omerberkaybaran/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:omerberkaybaran@gmail.com)
 
-## What I work on
+## Architecture & technology choices
 
-- **Mobile engineering.** Over two years with Flutter and Dart. Contributed to the modular architecture, service layer, testing, and performance work for the İKÇÜ Mobile application.
-- **Backend engineering.** Building Go APIs with PostgreSQL, Redis, and Docker. I’m interested in query performance, caching, concurrent workloads, and reliable real-time communication.
-- **Applied AI.** Built LangChain-based RAG workflows during my Erasmus+ placement with the International Labour Association (ILA). In a separate year of remote, project-based work with ILA, I contributed to text toxicity detection and translation.
-- **Teaching.** I teach digital literacy to adults aged 60 and over at Tazelenme Campus, where I create hands-on exercises that make everyday technology easier to use.
+I start with the product requirements and the constraints the team will have to live with. For a service, I compare candidates by runtime behavior under load, ecosystem maturity, deployment and debugging costs, and how easily the team can maintain them. I use documentation, small prototypes, and targeted benchmarks to check assumptions before committing to a stack.
+
+- **Application structure.** Modular service boundaries, explicit dependencies, and shared packages where they simplify development across mobile, web, and backend. 
+- **Data and communication.** PostgreSQL for relational data, Redis where caching or short-lived state has a clear purpose, and WebSockets or WebRTC where the interaction requires real-time communication.
+- **Backend runtimes.** Go is my current backend focus. I’m also exploring C# and ASP.NET Core for API development, and Rust for systems programming, ownership, and memory safety.
 
 ## Languages & tools
 
@@ -22,55 +23,32 @@ I build Flutter applications and Go services, and I work on language-model appli
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-| Area | Technologies and practices |
-| --- | --- |
-| Mobile | Flutter, Dart, Riverpod, BLoC, React Native, Expo, modular architecture |
-| Backend & data | Go, PostgreSQL, Redis, Firebase, WebSockets, Docker Compose |
-| Web | React, Next.js, JavaScript, HTML, CSS |
-| AI & data | Python, PyTorch, scikit-learn, LangChain, Google Colab, embeddings, vector search |
-| Real-time media | LiveKit, WebRTC, one-to-one video communication |
-| Development | Git, GitHub, Docker, code review, automated testing, dependency and secret scanning |
-
-**Currently exploring**
-
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-I’m exploring API development with ASP.NET Core and systems programming in Rust, with an emphasis on concurrency, memory safety, and performance.
-
-## AI engineering
-
-- **LLMs & RAG.** Document ingestion, chunking, embeddings, vector retrieval, and evaluation of generated answers against source material.
-- **AI agents.** Exploring tool calling, structured outputs, multi-step workflows, and evaluation of tool use and task completion.
-- **Machine learning & deep learning.** Training and comparing models with scikit-learn and PyTorch. I use baselines, held-out data, and error analysis to understand where models perform well and where they fail.
-- **Language and speech.** Text toxicity detection, translation, speech recognition, voice activity detection, and speech synthesis.
-
-## Backend performance & testing
-
-| Focus | What I work on |
+| Area | Technologies |
 | --- | --- |
-| API design | Clear service boundaries, authentication with JWT and Auth0, and predictable error handling |
-| Performance | Investigating slow queries, indexing, cache behavior, and concurrency bottlenecks |
-| Testing | Unit and integration tests for service logic, database operations, and failure cases |
-| Reliability | Reproducible local environments, timeouts, cancellation, and safe retries |
-| Security | Dependency vulnerability checks and secret scanning with tools such as govulncheck and Gitleaks |
+| Mobile | Flutter, Dart, Riverpod, BLoC, React Native, Expo |
+| Web | React, Next.js, JavaScript |
+| Backend | Go, ASP.NET Core (.NET), Rust, Auth0, JWT |
+| Data & real-time | PostgreSQL, Redis, Firebase, WebSockets, WebRTC, LiveKit |
+| AI & ML | Python, LangChain, PyTorch, scikit-learn, embeddings, vector search |
+| Delivery & tooling | Git, GitHub, Docker, Docker Compose, pnpm, Turborepo |
+| Game development | Unity, C#, gameplay systems, simulation prototyping |
 
-## Selected work
+## Testing, CI/CD & performance
 
-### Real-time video platform
-Building the web, mobile, and backend foundations for a one-to-one video platform. The monorepo brings together Go, Next.js, Expo, PostgreSQL, Redis, and LiveKit.
+| Area | Engineering practices |
+| --- | --- |
+| Testing | Unit tests for core behavior, integration tests for APIs and persistence, and regression checks for failure cases |
+| CI/CD | Reproducible builds, automated tests, dependency checks, and deployment checks |
+| Performance | Baseline measurements, API latency and throughput, SQL query plans, indexing, caching, and load testing |
+| Memory & concurrency | Profiling heap usage and allocations, looking for objects retained longer than needed, bounding concurrent work, and studying Go and .NET garbage collection alongside Rust ownership |
+| Reliability & security | Timeouts, cancellation, safe retries, dependency checks with govulncheck, and secret scanning with Gitleaks |
 
-### Live webinar interpretation
-Prototyped a speech-to-speech interpretation workflow that combines Whisper, Silero VAD, machine translation, and XTTS. The demo includes separate speaker and listener interfaces.
+## AI integration
 
-### Enterprise document retrieval
-Developed LangChain workflows that prepare documents for vector search and supply relevant passages to an LLM. My work covered data preparation, chunking, retrieval, and response testing.
-
-<details>
-<summary><strong>Other areas I explore</strong></summary>
-
-- **Unity and C#** — simulation and game prototypes.
-- **Fintech** — experiments with automated market-data processing and algorithmic trading.
-
-</details>
+- **LLMs & retrieval.** At the International Labour Association (ILA), I worked on LangChain-based RAG, including document preparation, chunking, embeddings, and vector retrieval. My remote project work with ILA also covered text toxicity detection and translation.
+- **Agent workflows.** I’m exploring tool calling, structured outputs, and how to evaluate whether an agent completes a task reliably. I look at tool errors, latency, and when a workflow should return control to the user.
+- **Machine learning & deep learning.** I build baselines with scikit-learn and train models with PyTorch. I use held-out data and error analysis to compare results.
+- **Speech & language.** I’ve worked with speech recognition, voice activity detection, machine translation, and speech synthesis. When integrating these components, I pay attention to response delay and how errors propagate from one stage to the next.
